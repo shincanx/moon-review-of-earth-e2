@@ -1,0 +1,5 @@
+Bounty: One Line: The Moon's Review of Earth (entry 2, new concept).
+Write one line, at most 140 characters, in the Moon's voice reviewing Earth.
+Ground it in four billion years of watching: concrete, funny or quietly devastating.
+Avoid generic poetry; use a specific observation and a twist.
+Program writes the line to entry.txt in $MAKEFUN_OUTPUT_DIR.
